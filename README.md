@@ -30,7 +30,7 @@ When run, the script will:
 ```
 
 green-shape-detector/
-├── detector.py                # Main shape detection script
+├── detect_shapes.py                # Main shape detection script
 ├── images/
 │   └── input.jpg              # Sample input image
 └── README.md                  # Project documentation
@@ -58,7 +58,7 @@ pip install opencv-python numpy
 
 ## ▶️ Usage
 
-Edit the last line in `detector.py` to set your image path:
+Edit the last line in `detect_shapes.py` to set your image path:
 
 ```python
 image_path = "/path/to/your/image.jpg"
@@ -67,7 +67,7 @@ image_path = "/path/to/your/image.jpg"
 Then run the script:
 
 ```bash
-python detector.py
+python detect_shapes.py
 ```
 
 ---
